@@ -1,0 +1,7 @@
+database design krne se phle 3 cheze sochni hain
+
+1.kis tarah ka record jaye ga iske andr
+2. kon konsi property jaye gyi or konse column jaye gy
+iske andr
+3.har column ke behave pe jo valuee aye gyi uski datatype
+kia hogi
